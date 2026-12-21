@@ -6,7 +6,7 @@ A utility for managing and synchronizing multiple git repositories across machin
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Written by Benjamin Day
-Pluralsight Author | Microsoft MVP | Scrum.org Professional Scrum Trainer
+Pluralsight Author | Microsoft MVP
 https://www.benday.com
 https://www.slidespeaker.ai
 info@benday.com
